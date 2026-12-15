@@ -11,7 +11,7 @@ Draft landing page untuk review dan serah terima ke developer. Belum final: semu
 | `ielts-b/` | IELTS · Versi B Daftar Langsung (usul `globalhub.id/ieltslive`) | Checkout Order Online |
 | `study-abroad-a/` | Study Abroad · Versi A Direct Offer | Checkout Order Online |
 | `study-abroad-b/` | Study Abroad · Versi B Konsultasi Dulu | Chat WhatsApp |
-| `schoboot/` | SchoBoot · Scholarship Bootcamp LPDP Prep (brief 20 Nov 2026) | Checkout Order Online (sementara link Essential, ganti `CONFIG.CHECKOUT_URL`) |
+| `schoboot/` | SchoBoot · Scholarship Bootcamp LPDP Prep (brief 20 Nov 2026) | Checkout Order Online `globalhub.orderonline.id/lpdp-preparation-bootcamp` (`CONFIG.CHECKOUT_URL`) |
 
 Tiap `index.html` berdiri sendiri (CSS dan JS sudah di dalam), jadi bisa langsung disalin ke server mana pun.
 
